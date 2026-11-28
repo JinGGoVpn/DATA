@@ -71,7 +71,7 @@ maxisviu="vless://${uuid}@help.viu.com.$dom:$none?path=/xvlessntls&encryption=no
 maxisfrez="vless://${uuid}@auth.opensignal.com:$xhttp?mode=auto&path=$path/xvless-xhttp-ntls&encryption=none&type=xhttp&host=cdn.opensignal.$dom#${user}-max-frez"
 
 #UMOBILE
-umobile3="vless://${uuid}@172.66.40.170:$none?path=/xvlessntls&encryption=none&type=ws&host=$dom#${user}-umobile-ws"
+umobile3="vless://${uuid}@104.148.17.22:$none?path=/xvlessntls&encryption=none&type=ws&host=$dom#${user}-umobile-ws"
 
 #YES
 yes="vless://${uuid}@104.17.147.22:$none?path=/vlessntls&encryption=none&type=ws&host=$dom#${user}-yes"
@@ -589,7 +589,7 @@ maxisviu="vless://${uuid}@help.viu.com.$dom:$none?path=/xvlessntls&encryption=no
 maxisfrez="vless://${uuid}@auth.opensignal.com:$xhttp?mode=auto&path=$path/xvless-xhttp-ntls&encryption=none&type=xhttp&host=cdn.opensignal.$dom#${user}-max-frez"
 
 #UMOBILE
-umobile3="vless://${uuid}@172.66.40.170:$none?path=/xvlessntls&encryption=none&type=ws&host=$dom#${user}-umobile-ws"
+umobile3="vless://${uuid}@104.148.17.22:$none?path=/xvlessntls&encryption=none&type=ws&host=$dom#${user}-umobile-ws"
 
 #YES
 yes="vless://${uuid}@104.17.147.22:$none?path=/vlessntls&encryption=none&type=ws&host=$dom#${user}-yes"
